@@ -25,31 +25,27 @@ In my free time I'm experimenting with **Go**, **Tauri**, **Deno**, **Solid** an
 
 **Apps and tools**
 
-| Project | What it does |
-|---|---|
-| [**Apex**](https://github.com/sthbryan/Apex) | Runs Claude Code, Codex, Gemini or any CLI in one window. *Rust · React* |
-| [**Curie**](https://github.com/sthbryan/curie) | Lists the agent skills you have installed and which tools use them. *React · Tauri* |
-| [**Fizza**](https://github.com/sthbryan/fizza) | Local kanban for you and your agents, on one SQLite file. *Go · Svelte* |
-| [**Asterism**](https://github.com/sthbryan/Asterism) | Stars, forks and downloads for the repos you pick, via `gh`. *Rust · React · Tauri* |
-| [**FTM**](https://github.com/sthbryan/ftm) | Tunnels for Foundry VTT without port forwarding. *Go · Svelte* |
-| [**Vaulty**](https://github.com/sthbryan/vaulty) | Env vars and SSH keys encrypted and synced through GitHub. *Go* |
-| [**Design Atlas**](https://github.com/sthbryan/design-atlas) | Reviewed design references and `DESIGN.md` styles for agents. *JavaScript* |
-| [**GiGi**](https://github.com/Zovaris/GiGi) | Keeps your Mac awake and looking busy. *Swift* |
-| [**Pulso**](https://github.com/Zovaris/Pulso) | Runs, stops and restarts your project scripts from the menu bar. *Rust · React · Tauri* |
-| [**EasyPass**](https://github.com/sthbryan/easy-pass) | Passwords from the terminal. *Go* |
-| [**Gitmoji Skill**](https://github.com/sthbryan/gitmoji-skill) | Semantic, emoji-driven commits for agents. *Shell* |
+- **[Apex](https://github.com/sthbryan/Apex)**: Claude Code, Codex and Gemini in one window. <sub>Rust · React</sub>
+- **[Curie](https://github.com/sthbryan/curie)**: Agent skills you have installed, no terminal needed. <sub>React · Tauri</sub>
+- **[Fizza](https://github.com/sthbryan/fizza)**: Local kanban for you and your agents. <sub>Go · Svelte</sub>
+- **[Asterism](https://github.com/sthbryan/Asterism)**: Stars, forks and downloads for chosen repos. <sub>Rust · React</sub>
+- **[FTM](https://github.com/sthbryan/ftm)**: Tunnels for Foundry VTT, no port forwarding. <sub>Go · Svelte</sub>
+- **[Vaulty](https://github.com/sthbryan/vaulty)**: Env vars and SSH keys, synced through GitHub. <sub>Go</sub>
+- **[Design Atlas](https://github.com/sthbryan/design-atlas)**: Design references and `DESIGN.md` styles for agents. <sub>JavaScript</sub>
+- **[GiGi](https://github.com/Zovaris/GiGi)**: Keeps your Mac awake and looking busy. <sub>Swift</sub>
+- **[Pulso](https://github.com/Zovaris/Pulso)**: Project scripts from the menu bar. <sub>Rust · React · Tauri</sub>
+- **[EasyPass](https://github.com/sthbryan/easy-pass)**: Passwords from the terminal. <sub>Go</sub>
+- **[Gitmoji Skill](https://github.com/sthbryan/gitmoji-skill)**: Semantic commits for agents. <sub>Shell</sub>
 
 **MCP servers and experiments**
 
-| Project | What it does |
-|---|---|
-| [**obscura-mcp-server**](https://github.com/sthbryan/obscura-mcp-server) | Headless browser search for agents. *TypeScript* |
-| [**browser-mcp**](https://github.com/sthbryan/browser-mcp) | Puppeteer automation with stealth, using your own browsers. *TypeScript* |
-| [**web-search-mcp**](https://github.com/sthbryan/web-search-mcp-server) | Web search on the Fetch API alone. *TypeScript* |
-| [**yir**](https://github.com/sthbryan/year-in-review) | Your GitHub year as a PNG card or Markdown. *Go · Preact* |
-| [**Local LLM Benchmark**](https://github.com/sthbryan/Local-LLM-Bechmark) | How local models handle coding tasks. *TypeScript · Bun* |
-| [**Weather Info API**](https://github.com/sthbryan/weather-info-api) | Forecasts, moon phase and templates. *TypeScript · Deno* |
-| [**Flutter Mason Bricks**](https://github.com/sthbryan/flutter_mason_bricks) | Mason bricks for GetX layer-first Flutter apps. *Dart* |
+- **[obscura-mcp-server](https://github.com/sthbryan/obscura-mcp-server)**: Headless browser search for agents. <sub>TypeScript</sub>
+- **[browser-mcp](https://github.com/sthbryan/browser-mcp)**: Puppeteer automation with stealth. <sub>TypeScript</sub>
+- **[web-search-mcp](https://github.com/sthbryan/web-search-mcp-server)**: Web search on the Fetch API alone. <sub>TypeScript</sub>
+- **[yir](https://github.com/sthbryan/year-in-review)**: Your GitHub year as a PNG or Markdown. <sub>Go · Preact</sub>
+- **[Local LLM Benchmark](https://github.com/sthbryan/Local-LLM-Bechmark)**: Local models on coding tasks. <sub>TypeScript · Bun</sub>
+- **[Weather Info API](https://github.com/sthbryan/weather-info-api)**: Forecasts, moon phase and templates. <sub>TypeScript · Deno</sub>
+- **[Flutter Mason Bricks](https://github.com/sthbryan/flutter_mason_bricks)**: GetX layer-first Flutter scaffolds. <sub>Dart</sub>
 
 ---
 
@@ -65,11 +61,11 @@ Everything else, versions and Gatekeeper notes: [sthbryan/homebrew-tap](https://
 
 ---
 
-<a href="https://git-wrapped.com/2026/sthbryan"><img src="./assets/wrapped-2026.png" width="720" alt="@sthbryan's GitHub Wrapped 2026"></a>
+<a href="https://git-wrapped.com/2026/sthbryan"><img src="./assets/wrapped-2026.png" width="640" alt="@sthbryan's GitHub Wrapped 2026"></a>
 
 <div align="center">
 
-<img height="150" src="https://streak-stats.demolab.com?user=sthbryan&theme=tokyonight&hide_border=true" />
-<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sthbryan&theme=tokyonight" />
+<img height="120" src="https://streak-stats.demolab.com?user=sthbryan&theme=tokyonight&hide_border=true" />
+<img height="120" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sthbryan&theme=tokyonight" />
 
 </div>
