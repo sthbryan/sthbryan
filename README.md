@@ -7,7 +7,7 @@
 
 [![Portfolio](https://img.shields.io/badge/justcallmebryan.com-000000?style=flat&logo=safari&logoColor=white)](https://justcallmebryan.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/sthbryan)
-[![X](https://img.shields.io/badge/@sthbryan__-000000?style=flat&logo=x&logoColor=white)](https://twitter.com/sthbryan_)
+[![X](https://img.shields.io/badge/@so__sthbryan-000000?style=flat&logo=x&logoColor=white)](https://x.com/so_sthbryan)
 ![Profile views](https://komarev.com/ghpvc/?username=sthbryan&style=flat&color=0e75b6)
 [![committers.top badge](https://user-badge.committers.top/el_salvador/sthbryan.svg)](https://committers.top/el_salvador)
 
