@@ -19,80 +19,53 @@ Working at **[Ábaco Capital](https://abacocapital.co/)** with **React** and **N
 
 In my free time I'm experimenting with **Go**, **Tauri**, **Deno**, **Solid** and **Unity**. Want to learn **Rust** someday. And yes, I'm genuinely afraid of cows.
 
----
-
-#### Next on the list
-
-[rwsdk](https://rwsdk.com) · [Elixir](https://elixir-lang.org) · [Charm stack](https://charm.land/libs/) · [LenisJS](https://lenis.darkroom.engineering) · [Ease](https://www.ease.dev/)
-
----
+**Next on the list:** [rwsdk](https://rwsdk.com) · [Elixir](https://elixir-lang.org) · [Charm stack](https://charm.land/libs/) · [LenisJS](https://lenis.darkroom.engineering) · [Ease](https://www.ease.dev/)
 
 ## Side Projects
 
-### Agent tooling
+**Apps and tools**
 
-| Project | Description | Stack |
-|---|---|---|
-| [**Apex**](https://github.com/sthbryan/Apex) | Runs Claude Code, Codex, Gemini or any CLI in one window, with real PTYs and shared context | Rust · React |
-| [**Curie**](https://github.com/sthbryan/curie) | Lists the agent skills you have installed and which tools use them | React · Tauri |
-| [**Fizza**](https://github.com/sthbryan/fizza) | Local kanban for you and your agents: web, CLI and MCP on one SQLite file | Go · Svelte |
-| [**Asterism**](https://github.com/sthbryan/Asterism) | Stars, forks and downloads for the repos you pick, via `gh` | Rust · React · Tauri |
-| [**Design Atlas**](https://github.com/sthbryan/design-atlas) | Reviewed design references and `DESIGN.md` styles for agents | JavaScript |
-| [**Gitmoji Skill**](https://github.com/sthbryan/gitmoji-skill) | Semantic, emoji-driven commits for agents | Shell |
+| Project | What it does |
+|---|---|
+| [**Apex**](https://github.com/sthbryan/Apex) | Runs Claude Code, Codex, Gemini or any CLI in one window. *Rust · React* |
+| [**Curie**](https://github.com/sthbryan/curie) | Lists the agent skills you have installed and which tools use them. *React · Tauri* |
+| [**Fizza**](https://github.com/sthbryan/fizza) | Local kanban for you and your agents, on one SQLite file. *Go · Svelte* |
+| [**Asterism**](https://github.com/sthbryan/Asterism) | Stars, forks and downloads for the repos you pick, via `gh`. *Rust · React · Tauri* |
+| [**FTM**](https://github.com/sthbryan/ftm) | Tunnels for Foundry VTT without port forwarding. *Go · Svelte* |
+| [**Vaulty**](https://github.com/sthbryan/vaulty) | Env vars and SSH keys encrypted and synced through GitHub. *Go* |
+| [**Design Atlas**](https://github.com/sthbryan/design-atlas) | Reviewed design references and `DESIGN.md` styles for agents. *JavaScript* |
+| [**GiGi**](https://github.com/Zovaris/GiGi) | Keeps your Mac awake and looking busy. *Swift* |
+| [**Pulso**](https://github.com/Zovaris/Pulso) | Runs, stops and restarts your project scripts from the menu bar. *Rust · React · Tauri* |
+| [**EasyPass**](https://github.com/sthbryan/easy-pass) | Passwords from the terminal. *Go* |
+| [**Gitmoji Skill**](https://github.com/sthbryan/gitmoji-skill) | Semantic, emoji-driven commits for agents. *Shell* |
 
-### Apps and CLIs
+**MCP servers and experiments**
 
-| Project | Description | Stack |
-|---|---|---|
-| [**GiGi**](https://github.com/Zovaris/GiGi) | Keeps your Mac awake and looking busy | Swift |
-| [**Pulso**](https://github.com/Zovaris/Pulso) | Runs, stops and restarts your project scripts from the menu bar | Rust · React · Tauri |
-| [**FTM**](https://github.com/sthbryan/ftm) | Tunnels for Foundry VTT without port forwarding | Go · Svelte |
-| [**Vaulty**](https://github.com/sthbryan/vaulty) | Env vars and SSH keys encrypted and synced through GitHub | Go |
-| [**EasyPass**](https://github.com/sthbryan/easy-pass) | Passwords from the terminal | Go |
-
-### MCP servers
-
-| Project | Description | Stack |
-|---|---|---|
-| [**obscura-mcp-server**](https://github.com/sthbryan/obscura-mcp-server) | Headless browser search for agents | TypeScript |
-| [**browser-mcp**](https://github.com/sthbryan/browser-mcp) | Puppeteer automation with stealth, using your own browsers | TypeScript |
-| [**web-search-mcp**](https://github.com/sthbryan/web-search-mcp-server) | Web search on the Fetch API alone | TypeScript |
-
-### Reports and experiments
-
-| Project | Description | Stack |
-|---|---|---|
-| [**yir**](https://github.com/sthbryan/year-in-review) | Your GitHub year as a PNG card or Markdown | Go · Preact |
-| [**Local LLM Benchmark**](https://github.com/sthbryan/Local-LLM-Bechmark) | How local models handle coding tasks | TypeScript · Bun |
-| [**Weather Info API**](https://github.com/sthbryan/weather-info-api) | Forecasts, moon phase and templates | TypeScript · Deno |
-| [**Flutter Mason Bricks**](https://github.com/sthbryan/flutter_mason_bricks) | Mason bricks for GetX layer-first Flutter apps | Dart |
+| Project | What it does |
+|---|---|
+| [**obscura-mcp-server**](https://github.com/sthbryan/obscura-mcp-server) | Headless browser search for agents. *TypeScript* |
+| [**browser-mcp**](https://github.com/sthbryan/browser-mcp) | Puppeteer automation with stealth, using your own browsers. *TypeScript* |
+| [**web-search-mcp**](https://github.com/sthbryan/web-search-mcp-server) | Web search on the Fetch API alone. *TypeScript* |
+| [**yir**](https://github.com/sthbryan/year-in-review) | Your GitHub year as a PNG card or Markdown. *Go · Preact* |
+| [**Local LLM Benchmark**](https://github.com/sthbryan/Local-LLM-Bechmark) | How local models handle coding tasks. *TypeScript · Bun* |
+| [**Weather Info API**](https://github.com/sthbryan/weather-info-api) | Forecasts, moon phase and templates. *TypeScript · Deno* |
+| [**Flutter Mason Bricks**](https://github.com/sthbryan/flutter_mason_bricks) | Mason bricks for GetX layer-first Flutter apps. *Dart* |
 
 ---
 
 ## Install
 
-The apps and CLIs are in a Homebrew tap:
-
 ```bash
 brew tap sthbryan/tap
-
-brew install --cask sthbryan/tap/apex     # Apex, Curie, Asterism, FTM, GiGi, Pulso
-brew install sthbryan/tap/fizza           # Fizza and ftm-cli
+brew install --cask sthbryan/tap/apex   # Apex, Curie, Asterism, FTM, GiGi, Pulso
+brew install sthbryan/tap/fizza         # Fizza and ftm-cli
 ```
 
-Full package list and Gatekeeper notes live in [sthbryan/homebrew-tap](https://github.com/sthbryan/homebrew-tap).
+Everything else, versions and Gatekeeper notes: [sthbryan/homebrew-tap](https://github.com/sthbryan/homebrew-tap).
 
 ---
 
-## 2026 in review
-
-<p align="center">
-
-[![@sthbryan's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=sthbryan&theme=0)](https://git-wrapped.com/2026/sthbryan)
-
-</p>
-
----
+<a href="https://git-wrapped.com/2026/sthbryan"><img src="./assets/wrapped-2026.png" width="720" alt="@sthbryan's GitHub Wrapped 2026"></a>
 
 <div align="center">
 
