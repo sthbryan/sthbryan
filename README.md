@@ -62,7 +62,7 @@ Everything else, versions and Gatekeeper notes: [sthbryan/homebrew-tap](https://
 ---
 
 <p align="center">
-  <a href="https://git-wrapped.com/2026/sthbryan"><img src="./assets/wrapped-2026.png" width="640" alt="@sthbryan's GitHub Wrapped 2026"></a>
+  <a href="https://git-wrapped.com/2026/sthbryan"><img src="https://git-wrapped.com/api/github/wrapped-card?username=sthbryan&theme=0" width="640" alt="@sthbryan's GitHub Wrapped 2026"></a>
 </p>
 
 <div align="center">
