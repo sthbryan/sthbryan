@@ -65,7 +65,7 @@ Everything else, versions and Gatekeeper notes: [sthbryan/homebrew-tap](https://
 
 <div align="center">
 
-<img height="120" src="https://streak-stats.demolab.com?user=sthbryan&theme=tokyonight&hide_border=true" />
-<img height="120" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sthbryan&theme=tokyonight" />
+<img height="150" src="https://streak-stats.demolab.com?user=sthbryan&theme=tokyonight&hide_border=true" />
+<img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sthbryan&theme=tokyonight" />
 
 </div>
